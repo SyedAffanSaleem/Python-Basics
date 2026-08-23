@@ -76,4 +76,31 @@
 # else :
 #     print(f"{n} is not prime.")
 
-# 
+#reverse a string 
+
+# a = "SyedAffan" 
+# print(a[::-1]) 
+# b = ""
+# for i in range(len(a)-1,-1,-1) :
+    #  b = b + a[i]
+
+# print(b)
+
+# palindrome 
+
+# x = "naman" 
+
+# b = ""
+
+# for i in range(len(x) -1 , -1 , -1) :
+#     b = b + x[i]
+
+# print(b)
+# if(x==b) : 
+#         print(x , "is palindrome ") 
+# else : 
+#     print("It is not a palindrome")
+
+
+# count or detect digits , alphabet , vowels and special characters 
+
